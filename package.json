@@ -1,0 +1,9 @@
+{
+  "name": "tehran-run",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TEHRAN RUN Android game",
+  "scripts": {"build": "echo Web assets ready"},
+  "dependencies": {"@capacitor/android": "^7.4.3", "@capacitor/core": "^7.4.3"},
+  "devDependencies": {"@capacitor/cli": "^7.4.3"}
+}
